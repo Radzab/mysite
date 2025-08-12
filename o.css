@@ -1,0 +1,85 @@
+
+    :root {
+      font-family: 'Segoe UI', sans-serif;
+      color: #1e293b;
+      background: #f1f5f9;
+    }
+    * {
+      transition: all 0.3s ease;
+    }
+    body { margin: 0; padding: 0; }
+    header {
+      background: linear-gradient(90deg, #0ea5e9, #2563eb);
+      color: white;
+      padding: 20px;
+      text-align: center;
+      animation: fadeInDown 0.8s ease-out;
+    }
+    header h1 { margin: 0; font-size: 28px; }
+    nav {
+      background: #1e293b;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 10px;
+      animation: fadeIn 1s ease-out;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+      position: relative;
+    }
+    nav a::after {
+      content: '';
+      position: absolute;
+      bottom: -3px;
+      left: 0;
+      width: 0%;
+      height: 2px;
+      background: #0ea5e9;
+      transition: width 0.3s ease;
+    }
+    nav a:hover::after {
+      width: 100%;
+    }
+    main {
+      max-width: 960px;
+      margin: 40px auto;
+      padding: 0 20px;
+      animation: fadeInUp 0.8s ease-out;
+    }
+    section {
+      background: white;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+      margin-bottom: 30px;
+      transform: translateY(0);
+    }
+    section:hover {
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+      transform: translateY(-4px);
+    }
+    section h2 { margin-top: 0; }
+    footer {
+      background: #1e293b;
+      color: #cbd5e1;
+      text-align: center;
+      padding: 20px;
+      animation: fadeIn 1s ease-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    @keyframes fadeInDown {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  
